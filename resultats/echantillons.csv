@@ -1,0 +1,4 @@
+"sample","n","positives","missing_educ"
+"A_train",1400,804,3
+"A_test",600,345,1
+"B_test",1000,333,4
